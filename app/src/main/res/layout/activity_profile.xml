@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Profile">
+
+    <ListView
+        android:id="@+id/lv_v_profile_levels"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="171dp"
+        android:layout_marginEnd="57dp"
+        android:layout_marginBottom="45dp"
+        app:layout_constraintBottom_toTopOf="@+id/btn_v_profile_friends"
+        app:layout_constraintEnd_toStartOf="@+id/btn_v_profile_adddrop"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_v_profile_username"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:layout_marginBottom="18dp"
+        android:text="USERNAME"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_profile_OSRSusername"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_v_profile_OSRSusername"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:layout_marginBottom="60dp"
+        android:text="OSRSUSER"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toTopOf="@+id/lv_v_profile_bossdrops"
+        app:layout_constraintStart_toStartOf="@+id/tv_v_profile_username"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_profile_username" />
+
+    <ListView
+        android:id="@+id/lv_v_profile_bossdrops"
+        android:layout_width="200dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="45dp"
+        app:layout_constraintBottom_toTopOf="@+id/btn_v_profile_addfriends"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_profile_OSRSusername" />
+
+    <Button
+        android:id="@+id/btn_v_profile_friends"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="47dp"
+        android:layout_marginEnd="126dp"
+        android:layout_marginBottom="78dp"
+        android:text="Friends"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btn_v_profile_addfriends"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lv_v_profile_levels" />
+
+    <Button
+        android:id="@+id/btn_v_profile_addfriends"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="33dp"
+        android:layout_marginBottom="4dp"
+        android:text="Add Friend"
+        app:layout_constraintBottom_toTopOf="@+id/btn_v_profile_logout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/btn_v_profile_friends"
+        app:layout_constraintTop_toBottomOf="@+id/lv_v_profile_bossdrops" />
+
+    <Button
+        android:id="@+id/btn_v_profile_adddrop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="46dp"
+        android:text="Add Drop"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/lv_v_profile_levels"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_profile_OSRSusername" />
+
+    <Button
+        android:id="@+id/btn_v_profile_logout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="18dp"
+        android:layout_marginBottom="17dp"
+        android:text="Logout"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btn_v_profile_addfriends"
+        app:layout_constraintTop_toBottomOf="@+id/btn_v_profile_addfriends" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
